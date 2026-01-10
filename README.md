@@ -1,5 +1,11 @@
-# WanderLust – (Full Stack MERN Project)
-<p align="center"> </p> <p align="center"> <b>A full-stack accommodation listing platform inspired by Airbnb.</b><br> Built with the MERN stack, Cloudinary & Mapbox 🌍 </p>
+# WanderLust – A Travel Accommodation Platform
+<p align="center"> <b>A full-stack Travel accommodation listing platform.</b><br/> Built using the MERN stack with Cloudinary & Mapbox integration. </p> <p align="center"> 🔗 <b>Live Link:</b> <a href="https://wanderlust-project-woe3.onrender.com" target="_blank"> https://wanderlust-project-woe3.onrender.com </a> </p>
+
+✨ Project Overview
+
+WanderLust is a full-stack accommodation listing platform that allows users to explore, create, and review rental listings.
+The project focuses on real-world full-stack development, including authentication, image handling, maps, and CRUD operations.
+
  • Features
  
 🔐User Authentication
